@@ -1,0 +1,225 @@
+{
+  "last_updated": "2026-03-23T16:20:00.000000+00:00",
+  "last_updated_local": "23/03/2026 à 16:20",
+  "stats": {
+    "total": 19,
+    "vulnerabilities": 4,
+    "news": 3,
+    "research": 3,
+    "incidents": 6,
+    "regulations": 3,
+    "critical": 4,
+    "high": 9
+  },
+  "entries": [
+    {
+      "id": "CVE-2026-1123",
+      "title": "CVE-2026-1123 — Fuite de contexte dans LangChain v0.3.x",
+      "description": "Vulnérabilité critique permettant à un attaquant de récupérer le contenu du contexte système (system prompt) via une injection de prompt spécialement conçue dans LangChain v0.3.0 à v0.3.5.",
+      "date": "2026-03-23",
+      "severity": "Critique",
+      "category": "Vulnérabilités",
+      "source": "NIST NVD / LangChain Security Advisory",
+      "url": "https://github.com/langchain-ai/langchain/security/advisories",
+      "color": "#c0392b"
+    },
+    {
+      "id": "NEWS-2026-0323",
+      "title": "OpenAI renforce son Red Team face aux attaques adversariales sur GPT-5",
+      "description": "OpenAI annonce l'expansion de son équipe red team interne suite à la découverte de nouvelles techniques d'attaque adversariale contournant les filtres de GPT-5 dans des scénarios multi-agents.",
+      "date": "2026-03-23",
+      "severity": "Haute",
+      "category": "Actualités",
+      "source": "The Hacker News / OpenAI Blog",
+      "url": "https://openai.com/research/safety",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "INC-2026-0323",
+      "title": "Attaque par jailbreak ciblant des assistants IA d'entreprise",
+      "description": "Une campagne coordonnée de jailbreak a ciblé plusieurs assistants IA déployés dans des entreprises du CAC 40, exfiltrant des informations confidentielles via des prompts obfusqués en base64.",
+      "date": "2026-03-23",
+      "severity": "Critique",
+      "category": "Incidents",
+      "source": "CERT-FR / AI Incident Database",
+      "url": "https://www.cert.ssi.gouv.fr/",
+      "color": "#c0392b"
+    },
+    {
+      "id": "RES-2026-0322",
+      "title": "Recherche : Vulnérabilités dans les systèmes RAG (Retrieval-Augmented Generation)",
+      "description": "Des chercheurs de l'Université de Stanford publient une étude démontrant que les architectures RAG sont vulnérables aux attaques par empoisonnement de la base vectorielle, permettant une manipulation des réponses générées.",
+      "date": "2026-03-22",
+      "severity": "Haute",
+      "category": "Recherche",
+      "source": "arXiv cs.CR / Stanford AI Lab",
+      "url": "https://arxiv.org/abs/cs.CR",
+      "color": "#9b59b6"
+    },
+    {
+      "id": "CVE-2026-0987",
+      "title": "CVE-2026-0987 — Injection de prompt dans Hugging Face Inference API",
+      "description": "Une vulnérabilité dans l'API d'inférence de Hugging Face permet à des utilisateurs malveillants de modifier le comportement des modèles hébergés via des headers HTTP spécialement forgés.",
+      "date": "2026-03-21",
+      "severity": "Haute",
+      "category": "Vulnérabilités",
+      "source": "NIST NVD / HuggingFace Security",
+      "url": "https://huggingface.co/security",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "NEWS-2026-0320",
+      "title": "ENISA publie son rapport annuel sur les menaces IA 2026",
+      "description": "L'Agence européenne de cybersécurité (ENISA) dévoile son panorama des menaces liées à l'IA pour 2026, identifiant les attaques multi-agents et l'abus des modèles de raisonnement comme menaces prioritaires.",
+      "date": "2026-03-20",
+      "severity": "Info",
+      "category": "Actualités",
+      "source": "ENISA",
+      "url": "https://www.enisa.europa.eu/publications/enisa-threat-landscape-ai",
+      "color": "#3498db"
+    },
+    {
+      "id": "RES-2026-0319",
+      "title": "Nouvelle technique d'attaque : Persistent Adversarial Context (PAC)",
+      "description": "Des chercheurs de Google DeepMind documentent une technique permettant d'intégrer des instructions malveillantes persistantes dans des modèles fine-tunés, survivant aux mises à jour de sécurité.",
+      "date": "2026-03-19",
+      "severity": "Critique",
+      "category": "Recherche",
+      "source": "Google DeepMind / arXiv",
+      "url": "https://deepmind.google/research/publications/",
+      "color": "#9b59b6"
+    },
+    {
+      "id": "CVE-2026-0741",
+      "title": "CVE-2026-0741 — Désérialisation non sécurisée dans TensorFlow Serving 2.17",
+      "description": "Une vulnérabilité de désérialisation dans TensorFlow Serving permet l'exécution de code arbitraire lors du chargement de modèles SavedModel provenant de sources non fiables.",
+      "date": "2026-03-18",
+      "severity": "Haute",
+      "category": "Vulnérabilités",
+      "source": "NIST NVD / Google Security",
+      "url": "https://github.com/tensorflow/tensorflow/security/advisories",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "INC-2026-0318",
+      "title": "Système de reconnaissance faciale IA piraté dans un aéroport européen",
+      "description": "Le système de contrôle biométrique basé sur l'IA d'un aéroport majeur a été compromis, permettant à des individus non autorisés de contourner les contrôles de sécurité via des attaques adversariales physiques.",
+      "date": "2026-03-18",
+      "severity": "Haute",
+      "category": "Incidents",
+      "source": "Europol / AIAAIC Database",
+      "url": "https://www.europol.europa.eu/",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "RES-2026-0316",
+      "title": "Étude : L'IA générative amplifie les attaques de phishing (taux +340%)",
+      "description": "Une étude conjointe IBM X-Force et Proofpoint révèle que l'utilisation de LLMs par des groupes APT a multiplié par 3,4 l'efficacité des campagnes de spear-phishing ciblées.",
+      "date": "2026-03-16",
+      "severity": "Haute",
+      "category": "Recherche",
+      "source": "IBM X-Force / Proofpoint Threat Research",
+      "url": "https://www.ibm.com/reports/threat-intelligence",
+      "color": "#9b59b6"
+    },
+    {
+      "id": "INC-001",
+      "title": "Manipulation de modèles LLM par injection de prompt",
+      "description": "Des attaques par injection de prompt ont permis de contourner les garde-fous de sécurité de plusieurs LLMs commerciaux, exposant des données sensibles.",
+      "date": "2026-03-15",
+      "severity": "Haute",
+      "category": "Incidents",
+      "source": "AIAAIC Database",
+      "url": "https://www.aiaaic.org/",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "CVE-2026-0512",
+      "title": "CVE-2026-0512 — Contournement de sandboxing dans Ollama v0.4.x",
+      "description": "Une vulnérabilité dans Ollama permet à un modèle de langage local d'accéder au système de fichiers hôte via des appels de fonctions malformés, contournant l'isolation du sandbox.",
+      "date": "2026-03-12",
+      "severity": "Haute",
+      "category": "Vulnérabilités",
+      "source": "NIST NVD / Ollama Security",
+      "url": "https://github.com/ollama/ollama/security",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "NEWS-2026-0311",
+      "title": "G7 Cybersécurité : Accord sur les standards de sécurité pour l'IA agentique",
+      "description": "Les pays du G7 s'accordent sur un cadre commun de certification de sécurité pour les systèmes IA agentiques autonomes, notamment dans les secteurs financier et médical.",
+      "date": "2026-03-11",
+      "severity": "Info",
+      "category": "Actualités",
+      "source": "G7 Digital Ministers / OCDE",
+      "url": "https://www.oecd.org/digital/",
+      "color": "#3498db"
+    },
+    {
+      "id": "INC-004",
+      "title": "Fuite de données d'entraînement d'un modèle GPT privé",
+      "description": "Des données personnelles confidentielles ont été extraites d'un modèle de langage propriétaire via des attaques d'extraction de données d'entraînement.",
+      "date": "2026-03-10",
+      "severity": "Moyenne",
+      "category": "Incidents",
+      "source": "AI Incident Database",
+      "url": "https://incidentdatabase.ai/",
+      "color": "#e67e22"
+    },
+    {
+      "id": "REG-003",
+      "title": "France — Stratégie nationale IA & cybersécurité",
+      "description": "Publication du plan d'action national pour sécuriser les déploiements d'IA dans les infrastructures critiques françaises.",
+      "date": "2026-03-05",
+      "severity": "Info",
+      "category": "Réglementations",
+      "source": "ANSSI / Gouvernement français",
+      "url": "https://www.ssi.gouv.fr/",
+      "color": "#27ae60"
+    },
+    {
+      "id": "INC-003",
+      "title": "Attaque par empoisonnement de données sur modèle médical",
+      "description": "Un modèle d'IA médicale a été compromis via l'injection de données corrompues dans son pipeline d'entraînement.",
+      "date": "2026-03-01",
+      "severity": "Haute",
+      "category": "Incidents",
+      "source": "AIAAIC Database",
+      "url": "https://www.aiaaic.org/",
+      "color": "#e74c3c"
+    },
+    {
+      "id": "REG-001",
+      "title": "EU AI Act — Phase 2 en vigueur",
+      "description": "Les obligations pour les systèmes IA à haut risque entrent en application. Les entreprises ont 6 mois pour se conformer.",
+      "date": "2026-03-01",
+      "severity": "Info",
+      "category": "Réglementations",
+      "source": "Commission Européenne",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "color": "#27ae60"
+    },
+    {
+      "id": "INC-002",
+      "title": "Deepfake utilisé dans une fraude financière de 25M€",
+      "description": "Un employé d'une multinationale a été victime d'une arnaque par deepfake vidéo, transférant 25 millions d'euros à des fraudeurs.",
+      "date": "2026-02-28",
+      "severity": "Critique",
+      "category": "Incidents",
+      "source": "AI Incident Database",
+      "url": "https://incidentdatabase.ai/",
+      "color": "#c0392b"
+    },
+    {
+      "id": "REG-002",
+      "title": "NIST AI RMF — Mise à jour du cadre de gestion des risques",
+      "description": "Le NIST publie la version 1.1 du cadre de gestion des risques IA, avec de nouvelles recommandations sur la transparence des LLMs.",
+      "date": "2026-02-15",
+      "severity": "Info",
+      "category": "Réglementations",
+      "source": "NIST",
+      "url": "https://www.nist.gov/artificial-intelligence",
+      "color": "#27ae60"
+    }
+  ]
+}
